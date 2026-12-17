@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" role="img">
+<rect width="720" height="420" fill="#10150e"/>
+<text x="36" y="42" font-family="Georgia,serif" font-size="24" fill="#f2e8d5">Seedlings per hectare by goal</text>
+<text x="36" y="64" font-family="monospace" font-size="12" fill="#9db38a">ara1006 Forest Guide - deterministic demo spacing</text>
+<rect x="56" y="283" width="120" height="67" rx="10" fill="#7ba05b"/>
+<text x="116" y="273" text-anchor="middle" font-family="monospace" font-size="16" fill="#f2e8d5">400</text>
+<text x="116" y="376" text-anchor="middle" font-family="monospace" font-size="13" fill="#cfe0b8">management</text>
+<rect x="216" y="163" width="120" height="187" rx="10" fill="#a8c686"/>
+<text x="276" y="153" text-anchor="middle" font-family="monospace" font-size="16" fill="#f2e8d5">1111</text>
+<text x="276" y="376" text-anchor="middle" font-family="monospace" font-size="13" fill="#cfe0b8">planting</text>
+<rect x="376" y="245" width="120" height="105" rx="10" fill="#d9c9a3"/>
+<text x="436" y="235" text-anchor="middle" font-family="monospace" font-size="16" fill="#f2e8d5">625</text>
+<text x="436" y="376" text-anchor="middle" font-family="monospace" font-size="13" fill="#cfe0b8">pruning</text>
+<rect x="536" y="70" width="120" height="280" rx="10" fill="#5d8a4a"/>
+<text x="596" y="60" text-anchor="middle" font-family="monospace" font-size="16" fill="#f2e8d5">1667</text>
+<text x="596" y="376" text-anchor="middle" font-family="monospace" font-size="13" fill="#cfe0b8">restoration</text>
+<line x1="36" y1="350" x2="684" y2="350" stroke="#3d4a33" stroke-width="2"/>
+</svg>
