@@ -1,0 +1,6 @@
+*.py linguist-language=Python
+tools/** linguist-vendored=true
+assets/** linguist-vendored=true
+Makefile linguist-vendored=true
+*.yml linguist-vendored=true
+*.md linguist-documentation=true
