@@ -1,0 +1,10 @@
+{
+  "goal": "restoration",
+  "area_ha": 2.4,
+  "soil": "loam",
+  "water": "seasonal",
+  "climate": "tropical",
+  "slope_pct": 12,
+  "canopy_pct": 35,
+  "native_only": true
+}
